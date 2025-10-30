@@ -1,0 +1,8 @@
+Promethease
+Version 0.1.166
+Analyzed dna-data-2025-10-29.zip <br>infiles /tmp/tmpxHPOM3
+On 2025-10-29 22:21:25.260477 UTC
+Found 59055 SNPedia genos
+
+promethease.html is the report. We're starting hear reports that some (browsers? OSs?) no longer allow double clicking on promethease.html to open the report. That will open the browser, but shows a blank page. If that happens to you, use File->Open to navigate to, then open, promethease.html
+
